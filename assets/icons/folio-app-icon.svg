@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Folio app icon</title>
+  <rect width="512" height="512" rx="112" fill="#183D30"/>
+  <g transform="translate(0 0)" style="color:#F5F0E5;--cutout:#183D30">
+<g>
+  <path d="M58 104 C126 104 190 120 244 157 L244 405 C190 369 126 350 58 350 Z" fill="currentColor"/>
+  <path d="M268 157 C322 120 386 104 454 104 L454 350 C386 350 322 369 268 405 Z" fill="currentColor"/>
+  <path d="M342 171 H398 V278 L370 255 L342 278 Z" fill="var(--cutout, #F5F0E5)"/>
+</g>
+</g>
+</svg>
