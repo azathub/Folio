@@ -1,5 +1,5 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:my_library/logic/theme_bloc/theme_bloc.dart';
+import 'package:my_library/logic/bloc/theme_bloc/theme_bloc.dart';
 
 double get cornerRadius => _cornerRadius!;
 double? _cornerRadius;

@@ -8,8 +8,9 @@ import 'package:hydrated_bloc/hydrated_bloc.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:my_library/core/constants/constants.dart';
 import 'package:my_library/core/constants/locale.dart';
-import 'package:my_library/logic/theme_bloc/theme_bloc.dart';
-import 'package:my_library/logic/welcome_bloc/welcome_bloc.dart';
+import 'package:my_library/logic/bloc/theme_bloc/theme_bloc.dart';
+import 'package:my_library/logic/bloc/welcome_bloc/welcome_bloc.dart';
+import 'package:my_library/logic/cubit/selected_books_cubit.dart';
 import 'package:my_library/ui/home_screen/home_screen.dart';
 import 'package:my_library/ui/welcome_screen/welcome_screen.dart';
 import 'package:path_provider/path_provider.dart';
@@ -50,6 +51,7 @@ class App extends StatelessWidget {
       providers: [
         BlocProvider(create: (context) => ThemeBloc()),
         BlocProvider(create: (context) => WelcomeBloc()),
+        BlocProvider(create: (context) => SelectedBooksCubit()),
       ],
       child: BlocBuilder<ThemeBloc, ThemeState>(
         builder: (context, themeState) {

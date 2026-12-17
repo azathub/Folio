@@ -26,6 +26,7 @@ dependencies:
   flutter_localizations:
     sdk: flutter
   flutter_svg: ^2.6.0
+  modal_bottom_sheet: ^3.0.0
 
 dev_dependencies:
   flutter_test:

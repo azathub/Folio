@@ -1,4 +1,7 @@
 {
+  "add_manually": "Add book manually",
+  "add_search": "Search in Open Library",
+  "add_scan": "Scan a barcode",
   "welcome_1": "Welcome to Folio",
   "welcome_1_description_1": "Your personal reading space to organize all your books in one place.",
   "welcome_1_description_2": "Build your own library, keep track of what you're reading, and discover a better way to manage your collection.",
@@ -8,6 +11,7 @@
   "welcome_3_description_2": "Highlight meaningful passages, save your favorite quotes, and keep inspiring ideas close.",
   "welcome_3_description_3": "Your books, your highlights, your thoughts — all in one place.",
   "start_button": "GET STARTED",
+  "selected": "Selected",
   "navBarBookshelf": "Books",
   "navBarStatistics": "Statistics",
   "navBarNotes": "Notes",
