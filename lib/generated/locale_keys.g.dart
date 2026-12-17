@@ -12,5 +12,10 @@ abstract class  LocaleKeys {
   static const welcome_3_description_2 = 'welcome_3_description_2';
   static const welcome_3_description_3 = 'welcome_3_description_3';
   static const start_button = 'start_button';
+  static const navBarBookshelf = 'navBarBookshelf';
+  static const navBarStatistics = 'navBarStatistics';
+  static const navBarNotes = 'navBarNotes';
+  static const navBarSettings = 'navBarSettings';
+  static const navBarAI = 'navBarAI';
 
 }
